@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 body{
     display: flex;
@@ -10,6 +9,7 @@ body{
     min-height: 100vh;
     justify-content: center;
     font-family: 'Lexend Deca', sans-serif;
+    background-color: hsl(0, 0%, 95%);
 }
 .hidden{
     display: none;
@@ -25,8 +25,12 @@ body{
     border-radius: 8px;
 }
 .card{
+    display: flex;
+    flex-direction: column;
     flex: 1;
-    padding: 2.25rem;
+    padding: 2.7rem;
+    gap: 1rem;
+    min-height: 28rem;
 }
 .sedans{
     background-color:  hsl(31, 77%, 52%);
@@ -39,8 +43,7 @@ body{
 }
 
 .card_title{
-    margin: 0 20px 20px 0;
-    margin-top: 20px;
+    margin-top: 1rem;
     font-family: "Big Shoulders", cursive; 
     font-weight: 700;
     font-size: 1.75rem;
@@ -49,22 +52,46 @@ body{
 }
 
 .card_text{
-    margin: 0 20px 20px 0;
-    margin-bottom: 5rem;
-    font-family: "Lexend Deca", sans-serif;
+    margin-top: 1rem;
     font-weight: 400;
     font-size: 0.9375rem;
     color: hsla(0, 0%, 100%, 0.75);
 }
 
 .card_link{
-    padding: 1rem;
-    margin-top: 40px;
+    display: inline-block;
+    text-decoration: none;
+    padding: 0.75rem 1.5rem;
+    margin-top: auto;
     border-radius: 50px;
+    align-self: flex-start;
     background-color: hsl(0, 0%, 95%);
+    border: 1px solid transparent;
     font-family: inherit;
+    font-size: 0.75rem;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
+.card_link:hover, .card_link:focus-visible{
+    background-color: transparent;
+    color:  hsl(0, 0%, 95%);
+    border-color:  hsl(0, 0%, 95%);
+}
+
+.card_link:focus-visible{
+    outline: 2px solid hsl(0, 0%, 100%);
+    outline-offset: 3px;
+}
+
+.sedan{
+    color: hsl(31, 77%, 52%);
+}
+.suv{
+    color: hsl(184, 100%, 22%);
+} 
+.lux{
+    color: hsl(179, 100%, 13%);
+}
 .attribution { 
     font-size: 0.6875rem; 
     text-align: center; 
