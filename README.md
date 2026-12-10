@@ -4,7 +4,7 @@ This is a solution to the [3-column preview card component challenge on Frontend
 
 ## Table of contents
 
-- [Overview]
+- [Overview](#overview)
   - [The challenge](#The-challenge)
   - [Screenshot](#screenshot)
   - [Links](#links)
@@ -32,8 +32,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/ElCracky21/3-column-preview-card-component.git)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Solution URL here](https://github.com/ElCracky21/3-column-preview-card-component.git)
+- Live Site URL: [Live site URL here](https://elcracky21.github.io/3-column-preview-card-component/)
 
 ## My process
 
@@ -54,7 +54,7 @@ Users should be able to:
 
 
 ### Useful resources
--**Google Fonts** - Used to load Lexend Deca and Big Shoulders.
+- **Google Fonts** - Used to load Lexend Deca and Big Shoulders.
 
 
 ### AI Collaboration
@@ -63,9 +63,9 @@ I used Claude as a tutor and code reviewer while building this project.
 
 - **How I used it:** I shared my HTML, CSS and screenshots, and asked it to review them, explain concepts (semantic HTML, rem vs px, gap, aria-label, :focus-visible), help me write the media query and walk me through the Git and GitHub steps.
 
--**What worked well:** It explained the reasons behind each suggestion, and comparing my screenshots with the design helped me find spacing problems.
+- **What worked well:** It explained the reasons behind each suggestion, and comparing my screenshots with the design helped me find spacing problems.
 
--**What didn't:** Some suggestions needed correcting. It assumed the cards were already flex columns and its first estimate of the icon size was off, so I took the real size from the SVG file. The spacing values were only starting points that I had to adjust by eye.
+- **What didn't:** Some suggestions needed correcting. It assumed the cards were already flex columns and its first estimate of the icon size was off, so I took the real size from the SVG file. The spacing values were only starting points that I had to adjust by eye.
 
 
 ## Author
